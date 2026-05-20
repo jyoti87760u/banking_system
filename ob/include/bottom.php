@@ -1,0 +1,2 @@
+<p class="fl_left">Copyright &copy; 2011 - All Rights Reserved - <a href="#">WebDesignsTutorial</a></p>
+    <p class="fl_right">Design by <a href="http://webdesignstutorial.com/" title="web design blog">webdesignstutorial</a></p>
